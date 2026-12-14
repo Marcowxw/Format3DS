@@ -1,0 +1,6 @@
+bin/
+dist/
+*.pfx
+*.p12
+*.vhd
+*.img

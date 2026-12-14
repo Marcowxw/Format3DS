@@ -1,0 +1,36 @@
+FORMAT3DS - Formateador FAT32 para microSD de Nintendo 3DS
+==========================================================
+
+ATENCIÓN
+- Formatear BORRA TODO el contenido de la tarjeta. Haz antes una copia de tus archivos.
+- Versión preliminar: probada sobre imágenes de disco, todavía no sobre una microSD física.
+  Se ofrece tal cual, sin garantía.
+
+USO
+1. Extrae el ZIP en tu equipo (NO ejecutes el programa desde la microSD que vas a formatear).
+2. Inserta la microSD en el lector.
+3. Abre Format3DS.exe y acepta el permiso de administrador (es necesario para escribir en la tarjeta).
+4. Elige la tarjeta (comprueba el modelo, el tamaño y la letra), deja las opciones por defecto y pulsa "Formatear".
+5. Cuando aparezca "¡Listo!", la tarjeta está lista para la 3DS.
+
+Requisitos: Windows 10 u 11 (en Windows 7 SP1 u 8.1, instala antes .NET Framework 4.8).
+
+COMPROBAR QUE EL ARCHIVO ES EL ORIGINAL
+El archivo SHA256SUMS.txt contiene la huella SHA-256 de Format3DS.exe. Para comprobarla, abre PowerShell
+en esta carpeta y ejecuta:
+
+    Get-FileHash .\Format3DS.exe -Algorithm SHA256
+
+El valor debe coincidir con el de SHA256SUMS.txt y con el publicado en la página de descargas.
+Si no coincide, no uses el archivo.
+
+AVISOS DE WINDOWS
+- El programa todavía no tiene firma digital, así que Windows mostrará "Editor: Desconocido".
+- "Windows protegió su PC" (SmartScreen) no es una detección de virus: aparece con programas descargados de
+  Internet que aún no tienen "reputación". Si confías en el archivo, pulsa "Más información" > "Ejecutar de
+  todas formas".
+- Si usas Windows 11 con el "Control inteligente de aplicaciones" activado, es posible que lo bloquee por no
+  estar firmado.
+
+Código fuente, novedades y ayuda: https://github.com/Marcowxw/Format3DS
+Proyecto personal y no oficial, sin relación con Nintendo.
